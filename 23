@@ -15,6 +15,9 @@ https://streamer1.streamhost.org/salive/GMI3anjoh/chunklist_w1029367067.m3u8
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/sbt.png" group-title="aberta",SBT 
 https://dai.google.com/linear/hls/pa/event/Gmgmn9icSMOL6TAePageWQ/stream/94bacf1d-7540-42f8-bb21-ccf7ab616dda:SCL2/variant/0ded2e802add945e46654b5b8226ed9d/bandwidth/3860587.m3u8
 
+#EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/sbt.png" group-title="aberta",SBT SP2
+https://dai.google.com/linear/hls/pa/event/Gmgmn9icSMOL6TAePageWQ/stream/7c7fcb32-916b-4673-b1d1-d7f8d7f347e6:SCL2/variant/db174f1522e6319cee352ec16831122c/bandwidth/590396.m3u8
+
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/sbt.png" group-title="aberta",SBT NEWS
 https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/9e19dc5b-059e-48bf-ba43-904bc3739c0b:SCL2/variant/c99d2ab0d64c3b2c5e12915279ff25a7/bandwidth/3126348.m3u8
 
