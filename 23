@@ -31,7 +31,7 @@ https://video05.logicahost.com.br/tvguajara/tvguajara/playlist.m3u8
 https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/9e19dc5b-059e-48bf-ba43-904bc3739c0b:SCL2/variant/c99d2ab0d64c3b2c5e12915279ff25a7/bandwidth/3126348.m3u8
 
 #EXTINF:-1 tvg-logo="https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png" group-title="Canais | GLOBO",EPTV RP
-http://cdn11.cc:80/RomuloCF/102030/122760.ts
+https://rdcanais.pro/globosp
 
 #EXTINF:-1 tvg-logo="https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png" group-title="Canais | GLOBO",TV GLOBO SP1
 http://mxlive.info:2052/mai70/1510/50266
