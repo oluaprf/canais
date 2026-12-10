@@ -19,7 +19,7 @@ https://dai.google.com/linear/hls/pa/event/Gmgmn9icSMOL6TAePageWQ/stream/7c7fcb3
 https://dai.google.com/linear/hls/pa/event/Gmgmn9icSMOL6TAePageWQ/stream/7c7fcb32-916b-4673-b1d1-d7f8d7f347e6:SCL2/variant/db174f1522e6319cee352ec16831122c/bandwidth/590396.m3u8
 
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/sbt.png" group-title="aberta",SBT NEWS
-https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/9e19dc5b-059e-48bf-ba43-904bc3739c0b:SCL2/variant/c99d2ab0d64c3b2c5e12915279ff25a7/bandwidth/3126348.m3u8
+https://sbtnews.maissbt.com/3.m3u8
 
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/sbt.png" group-title="aberta",SBT SP1
 https://6836041ea1117.streamlock.net/cverde/cverde/chunklist_w435613701.m3u8
