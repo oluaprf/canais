@@ -16,7 +16,7 @@ https://dai.google.com/linear/hls/pa/event/Gmgmn9icSMOL6TAePageWQ/stream/7c7fcb3
 https://dai.google.com/linear/hls/pa/event/Gmgmn9icSMOL6TAePageWQ/stream/7c7fcb32-916b-4673-b1d1-d7f8d7f347e6:SCL2/variant/db174f1522e6319cee352ec16831122c/bandwidth/590396.m3u8
 
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/sbt.png" group-title="aberta",SBT SP2
-https://dai.google.com/linear/hls/pa/event/Gmgmn9icSMOL6TAePageWQ/stream/7c7fcb32-916b-4673-b1d1-d7f8d7f347e6:SCL2/variant/db174f1522e6319cee352ec16831122c/bandwidth/590396.m3u8
+https://customer-nqp6akcgygwktc9u.cloudflarestream.com/57d1abf5426d345be0feddef6afc6dd3/manifest/video.m3u8
 
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/sbt.png" group-title="aberta",SBT NEWS
 https://sbtnews.maissbt.com/3.m3u8
@@ -79,16 +79,16 @@ https://media.cdntvms.com.br/band_sat/tracks-v1a1/mono.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/chunklist.m3u8
 
 #EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/arapuam.png" group-title="Aberta", RedeTV!
-https://live.eu-north-1b.cf.dmcdn.net/sec2(SAM2idl86hthmLGxUjSZRZg50wciGkRudQNMQaEyUsvveplXS-lvNW1N3LfIi_skTttDUYGslhXU1Dnvxd4Fi3OWVQuisyESqI_88fJRKFT0F6v4-tnwKHPuyZ27ggpv)/dm/3/x8xps0s/d/live-720.m3u8#cell=lcf-eu-north-1b
+https://stream.esemrede.com.br/live/redetves.m3u8
 
-#EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/arapuam.png" group-title="Aberta", RedeTV 
-https://live.eu-north-1b.cf.dmcdn.net/sec2(SAM2idl86hthmLGxUjSZRZg50wciGkRudQNMQaEyUsvveplXS-lvNW1N3LfIi_skTttDUYGslhXU1Dnvxd4Fi3OWVQuisyESqI_88fJRKFT0F6v4-tnwKHPuyZ27ggpv)/dm/3/x8xps0s/d/live-720.m3u8#cell=lcf-eu-north-1b
+#EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Poster/webp/ed777683fdb619972ae85298a4925b40.webp?v=1794229460" group-title="Aberta", CazeTV 
+https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/a4lEiwk.png" group-title="Aberta", Multishow
 http://mxlive.info:2052/mai70/1510/180483
 
-#EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/arapuam.png" group-title="Aberta", ACritica 
-https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/chunklist.m3u8
+#EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/arapuam.png" group-title="Aberta", RedeTV
+https://stream.esemrede.com.br/live/redetves.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/a4lEiwk.png" group-title="Aberta", Multishow
 http://mxlive.info:2052/mai70/1510/50292
@@ -142,7 +142,7 @@ https://59f1cbe63db89.streamlock.net:1443/topmixtv/_definst_/topmixtv/chunklist_
 https://video02.kshost.com.br/edinardo2448/edinardo2448/chunklist_w1653887161.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2b1ea269f673bbd4459aa53f2b78ff14.webp" group-title="Religioso", Plenitude TV
-https://strv.painelvox.top/plenitude/plenitude/chunklist_w1440204835.m3u8
+https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/2b1ea269f673bbd4459aa53f2b78ff14.webp" group-title="Religioso", Plenitude TV
 https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
@@ -175,10 +175,10 @@ https://58a4464faef53.streamlock.net/impd/ngrp:impd_all/playlist.m3u8
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/redegospel.png" group-title="Religioso",Rede Gospel
-https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
+https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/redegospel.png" group-title="Religioso",Rede Gospel
-https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/chunklist.m3u8
+https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/redegospel.png" group-title="Religioso",Rede Gospel
 https://cdn.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
