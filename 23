@@ -31,25 +31,19 @@ https://video05.logicahost.com.br/tvguajara/tvguajara/playlist.m3u8
 https://dai.google.com/linear/hls/pa/event/1XSOdtQ0SH2G8OEmEfGgjQ/stream/9e19dc5b-059e-48bf-ba43-904bc3739c0b:SCL2/variant/c99d2ab0d64c3b2c5e12915279ff25a7/bandwidth/3126348.m3u8
 
 #EXTINF:-1 tvg-logo="https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png" group-title="Canais | GLOBO",EPTV RP
-https://rdcanais.pro/globosp
+http://rtv30t.com:80/764736/9711Aq/131178.ts
 
 #EXTINF:-1 tvg-logo="https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png" group-title="Canais | GLOBO",TV GLOBO SP1
-http://mxlive.info:2052/mai70/1510/50266
-
-#EXTINF:-1 tvg-logo="https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png" group-title="Canais | GLOBO",TV GLOBO SP2
-https://live-as-10-02.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtYXMtMTAtMDIudmlkZW8uZ2xvYm8uY29tIiwiZXhwIjoxNzQ4NzA5Mzg5LCJpYXQiOjE3NDg2MjI5ODksImlzcyI6InBsYXliYWNrLWFwaS1wcm9kLWdjcCIsIm93bmVyIjoiNTY3ZWY3YjEtYTlhNC00NjU5LWJhOTUtZWM2MjM3YTU2ZWUxIiwicGF0aCI6Ii9saXZlL2YoaT0yKS9nbG9iby1yaWIvcGxheWxpc3QubTN1OCJ9.Pn8_DYXdYMMr-zn6XQ0af0nUklIhub25aBlRAP4yUDm2YiYFvdttl3r03mNhAC1kIPvoppWmRkuiZxEcosPAE9Sp7OSjt5u3u3rTXraMlllZuuNYJCpr2uLYopgqs_qubw439nNl5vAtxNKi_YpvuzK0BHnecDhc6Ig0yWflVRAZoGSIegegZJPUi4lFz_RCHOTdDAOIs7Rw34-K0KTDBS1MWu_9129-5N1LCSR7XcI5JjEzJHbxdvQmJiI1CsWezlj-c-dxiBWk_E_br58CuV-NtFwlSdiEBIKZSYiiBpmZq5RkG7QssqlcMZTpVcuJZMl8M1gZ7Zi0dbCQWkluVw/live/f(i=2)/globo-rib/playlist.m3u8
+http://rtv30t.com:80/764736/9711Aq/131172.ts
 
 #EXTINF:-1 tvg-logo="https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png" group-title="Canais | GLOBO",TV GLOBO SP
-https://rdcanais.pro/globosp
+http://rtv30t.com:80/764736/9711Aq/131212.ts
 
-#EXTINF:-1 tvg-logo="https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png" group-title="Canais | GLOBO",EPTV RP SD
-http://mxlive.info:2052/mai70/1510/50272
-
-#EXTINF:-1 tvg-logo="https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png" group-title="Canais | GLOBO",EPTV RP
-http://trabalho724.top:8080/5193271958/5193271ips1/64854
+#EXTINF:-1 tvg-logo="https://gkpb.com.br/wp-content/uploads/2021/12/novo-logo-da-globo-png.png" group-title="Canais | GLOBO",TV GLOBO SP
+http://rtv30t.com:80/764736/9711Aq/72040.ts
 
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/recordtv.png" group-title="Variedades", RecordTV SP
-https://media.cdntvms.com.br/record_nacional_sat/tracks-v1a1/mono.m3u8
+http://tvconquistalrv.duckdns.org:8080/hls/tvconquistalrv.m3u8
 
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/recordtv.png" group-title="Variedades", RecordTV SP
 https://alanza.iptv2022.com/sh/RecordTV/index.m3u8
@@ -70,7 +64,7 @@ https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
 https://stream.ads.ottera.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/band.png" group-title="Aberta",Band
-https://media.cdntvms.com.br/band_sat/tracks-v1a1/mono.m3u8
+http://rtv30t.com:80/764736/9711Aq/72597.ts
 
 #EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/band.png" group-title="Aberta",Band1
 https://media.cdntvms.com.br/band_sat/tracks-v1a1/mono.m3u8
