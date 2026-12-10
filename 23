@@ -12,8 +12,8 @@ https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/sbt.png" group-title="aberta",SBT Thati
 https://dai.google.com/linear/hls/pa/event/Gmgmn9icSMOL6TAePageWQ/stream/7c7fcb32-916b-4673-b1d1-d7f8d7f347e6:SCL2/variant/db174f1522e6319cee352ec16831122c/bandwidth/590396.m3u8
 
-#EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/sbt.png" group-title="aberta",SBT 
-https://dai.google.com/linear/hls/pa/event/Gmgmn9icSMOL6TAePageWQ/stream/7c7fcb32-916b-4673-b1d1-d7f8d7f347e6:SCL2/variant/db174f1522e6319cee352ec16831122c/bandwidth/590396.m3u8
+#EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/sbt.png" group-title="aberta",SBT RJ
+http://rtv30t.com:80/764736/9711Aq/108681.ts
 
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/sbt.png" group-title="aberta",SBT SP2
 https://customer-nqp6akcgygwktc9u.cloudflarestream.com/57d1abf5426d345be0feddef6afc6dd3/manifest/video.m3u8
@@ -22,7 +22,7 @@ https://customer-nqp6akcgygwktc9u.cloudflarestream.com/57d1abf5426d345be0feddef6
 https://sbtnews.maissbt.com/3.m3u8
 
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/sbt.png" group-title="aberta",SBT SP1
-https://6836041ea1117.streamlock.net/cverde/cverde/chunklist_w435613701.m3u8
+http://rtv30t.com:80/764736/9711Aq/77963.ts
 
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/tvguajara.png" group-title="aberta", SBT TV Guajará (PA)
 https://video05.logicahost.com.br/tvguajara/tvguajara/playlist.m3u8
@@ -45,8 +45,8 @@ http://rtv30t.com:80/764736/9711Aq/72040.ts
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/recordtv.png" group-title="Variedades", RecordTV SP
 http://tvconquistalrv.duckdns.org:8080/hls/tvconquistalrv.m3u8
 
-#EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/recordtv.png" group-title="Variedades", RecordTV SP
-https://alanza.iptv2022.com/sh/RecordTV/index.m3u8
+#EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/recordtv.png" group-title="Variedades", RecordTV RJ
+http://rtv30t.com:80/764736/9711Aq/72594.ts
 
 #EXTINF:-1 tvg-logo="https://listaiptvbrasil.com/logos/imagens/recordtv.png" group-title="Variedades", RecordTV SP1
 https://media.cdntvms.com.br/record_nacional_sat/tracks-v1a1/mono.m3u8
@@ -67,7 +67,7 @@ https://stream.ads.ottera.tv/playlist.m3u8
 http://rtv30t.com:80/764736/9711Aq/72597.ts
 
 #EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/band.png" group-title="Aberta",Band1
-https://media.cdntvms.com.br/band_sat/tracks-v1a1/mono.m3u8
+http://rtv30t.com:80/764736/9711Aq/79311.ts
 
 #EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/band.png" group-title="Aberta",Band
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/chunklist.m3u8
@@ -79,13 +79,13 @@ https://stream.esemrede.com.br/live/redetves.m3u8
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/a4lEiwk.png" group-title="Aberta", Multishow
-http://mxlive.info:2052/mai70/1510/180483
+http://rtv30t.com:80/764736/9711Aq/131193.ts
 
 #EXTINF:-1 tvg-logo="https://listaiptv.gratis/logos/imagens/arapuam.png" group-title="Aberta", RedeTV
-https://stream.esemrede.com.br/live/redetves.m3u8
+http://rtv30t.com:80/764736/9711Aq/72299.ts
 
 #EXTINF:-1 tvg-logo="https://imgur.com/a4lEiwk.png" group-title="Aberta", Multishow
-http://mxlive.info:2052/mai70/1510/50292
+http://rtv30t.com:80/764736/9711Aq/72182.ts
 
 #EXTINF:-1 tvg-id="GNT" tvg-logo="https://imgur.com/8RDEcE9.png" group-title="Canais | VARIEDADES",Fronteiras
 https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8
